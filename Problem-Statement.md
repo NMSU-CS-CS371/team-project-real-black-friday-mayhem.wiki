@@ -4,23 +4,21 @@ Our vision for this game is to create an engaging, interactive experience with m
 
 
 ## End User Profile
-###What do they look like?
+### What do they look like?
 - Gamers
 - Kids
 
 ### What are their capabilities? 
-- basic video game contols
-- they can read
+- Basic video game contols
+- tThey can read
 
 ### What are there deficiencies? 
-- gets bored easly
-- doesnt like the vibe
-
+- Gets bored easly
+- Doesnt like the vibe
 
 ### Why? 
-- social media
-- personal pefrences
-
+- Social media
+- Personal pefrences
 
 ## Value Proposition
 
