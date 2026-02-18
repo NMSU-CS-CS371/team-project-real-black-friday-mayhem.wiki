@@ -1,16 +1,16 @@
 Welcome to the team-project-real-black-friday-mayhem wiki!
 # Black Friday Mayhem
 
+## What it's about:
+-Black Friday Mario Kart Florida Massacre (TEMP)
+-This game is about driving a grocery cart around a grocery store on black friday, trying to get as much stuff as possible within a set time limit.
+
 ## Team Members:
 - Jaiden Covarrubias
 - Jaiden Hernandez
 - Jolena Stolp
 - Logan Flowers
 - Samiel Thai
-
-## What it's about:
-Black Friday Mario Kart Florida Massacre (TEMP)
-This game is about driving a grocery cart around a grocery store on black friday, trying to get as much stuff as possible within a set time limit.
 
 ## Pages
 - [Problem Statement](https://github.com/NMSU-CS-CS371/team-project-real-black-friday-mayhem/wiki/Problem-Statement)
