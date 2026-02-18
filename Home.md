@@ -1,5 +1,6 @@
 Welcome to the team-project-real-black-friday-mayhem wiki!
-## Black Friday Mayhem
+# Black Friday Mayhem
+
 ## Team Members:
 - Jaiden Covarrubias
 - Jaiden Hernandez
@@ -17,6 +18,6 @@ Black Friday Mario Kart Florida Massacre (TEMP)
 - [Sprints Page](https://github.com/NMSU-CS-CS371/team-project-real-black-friday-mayhem/wiki/Sprints)
 - [Non-functional Requirements](https://github.com/NMSU-CS-CS371/team-project-real-black-friday-mayhem/wiki/Non%E2%80%90Functional-Requirements)
 - [Software Design](https://github.com/NMSU-CS-CS371/team-project-real-black-friday-mayhem/wiki/Software-Design)
-- [Verification and Validation](url)
+- [Verification and Validation](https://github.com/NMSU-CS-CS371/team-project-real-black-friday-mayhem/wiki/Verification-and-Validation)
 
 
