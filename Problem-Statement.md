@@ -9,16 +9,16 @@ Our vision for this game is to create an engaging, interactive experience with m
 - Kids
 
 ### What are their capabilities? 
-- Basic video game contols
-- tThey can read
+- Basic video game controls
+- They can read
 
-### What are there deficiencies? 
-- Gets bored easly
-- Doesnt like the vibe
+### What are their deficiencies? 
+- Gets bored easily
+- Doesn't like the vibe
 
 ### Why? 
 - Social media
-- Personal pefrences
+- Personal preferences
 
 ## Value Proposition
 
