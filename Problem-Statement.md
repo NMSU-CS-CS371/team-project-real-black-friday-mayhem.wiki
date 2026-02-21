@@ -21,5 +21,6 @@ Our vision for this game is to create an engaging, interactive experience with m
 - Personal preferences
 
 ## Value Proposition
+- Briefly describe the value your product will create for the customer.
 
 ## Product Core
