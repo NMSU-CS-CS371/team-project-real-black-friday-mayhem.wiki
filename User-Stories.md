@@ -1,16 +1,16 @@
 User stories go here.
 --Example of a User story--
-Story: As a [role] I/we want to [capability] so that [goal].
-Elaboration: [rest of story parts would be here]
-Constraints:
-Effort Estimation:
-Acceptance Test: 
+- Story: As a [role] I/we want to [capability] so that [goal].
+- Elaboration: [rest of story parts would be here]
+- Constraints:
+- Effort Estimation:
+- Acceptance Test: 
 
 1. As players, we want to play something fun so that we're not bored.
 2. As a gamer, I want to control the character so that I can have an interactive experience.
 3. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 4. As a kid, I want a simple design so that I can understand how to play easily.
-5. As a college student, I want to live 2008's black friday so that I can feel the rush of having money.
+5. As a college student, I want to relive 2008's black friday so that I can feel the rush of having money.
 6. As a cashier I want to experience the worst Black Friday so that I can be grateful today.
 
 
