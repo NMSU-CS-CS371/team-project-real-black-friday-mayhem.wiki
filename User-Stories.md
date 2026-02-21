@@ -4,6 +4,6 @@ User stories go here.
 3. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 4. As a kid, I want a simple design so that I can understand how to play easily.
 5. As a college student, I want to relive 2008's black friday so that I can feel the rush of having money.
-6. As a [role] I/we want to [capability] so that [goal].
+6. As a cashier I want to experience the worst Black Friday so that I can be grateful today.
 
 
