@@ -21,9 +21,9 @@ Our vision for this game is to create an engaging, interactive experience with m
 - Personal preferences
 
 ## Value Proposition
--Nostalgia for people who were around for that
--Simple gameplay for broad range of players
--Funny NPC interactions
+- Nostalgia for people who were around for that
+- Simple gameplay for broad range of players
+- Funny NPC interactions
 
 ## Product Core
 - Describe the single thing that your product will do better than any others. This will help your project effort to focus on what really matters.
