@@ -1,1 +1,8 @@
 User stories go here.
+1. As gamers, we want to play something fun so that we're not bored.
+2. As a gamer, I want to control the character so that I can have an interactive experience.
+3. As a gamer, I want to have a good story so that I can immerse myself in the game.
+4. As a kid, I want a simple design so that I can understand how to play easily.
+5. As a Gamer I want to relive 2008's black friday so that I can feel a rush.
+
+
