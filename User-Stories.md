@@ -1,4 +1,10 @@
 ### 1. As players, we want to play something fun so that we're not bored.
+- Elaboration: The player should not get too bored during gameplay, but also not too frustrated by difficulty or unforgiving errors in code. 
+- Constraints: Create something easy to learn but hard to master
+- Effort Estimation: 144
+- Acceptance Test: The game keeps a user longer than 10 minutes, preferably says something along the lines of "I forgot how long I was playing" and would play outside of play testing. 
+
+
 
 ### 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
 - Elaboration: Users should have the ability to control the character so that they can escape reality with a 2D character making there own choices.
