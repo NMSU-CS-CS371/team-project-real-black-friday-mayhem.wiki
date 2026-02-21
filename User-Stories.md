@@ -7,7 +7,10 @@
 - Acceptance Test: The user can control the character
 
 ## 3. As a kid, I want a simple design so that I can understand how to play easily.
-
+ - Elaboration: Kids have less gaming experience and fewer fine motor skills. They generally prefer playing something they feel they can pick up and play.
+ - Constraints: Keep the game interesting for all ages without being too complex.
+ - Effort Estimation: 21
+ - Acceptance Test: Is the game easy to pick up and play?
 ## 4. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 
 ## 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
