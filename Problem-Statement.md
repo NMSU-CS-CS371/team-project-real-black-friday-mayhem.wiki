@@ -24,3 +24,4 @@ Our vision for this game is to create an engaging, interactive experience with m
 - Briefly describe the value your product will create for the customer.
 
 ## Product Core
+- Describe the single thing that your product will do better than any others. This will help your project effort to focus on what really matters.
