@@ -11,7 +11,10 @@ User stories go here.
 3. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 4. As a kid, I want a simple design so that I can understand how to play easily.
 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
-6. As a cashier I want to experience the worst Black Friday so that I can be grateful today.
-- I have only been told horrors of those days, I need to experience this.
+6. Story: As a cashier I want to experience the worst Black Friday so that I can be grateful today.
+- Elaboration: I have only been told horrors of those days, I need to experience this.
+- Constraints: none
+- Effort Estimation: 5
+- Acceptance Test: Make game as accurate to the 2008 Black Friday as possible for full immersion.
 
 
