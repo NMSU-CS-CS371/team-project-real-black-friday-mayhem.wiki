@@ -1,4 +1,4 @@
-# 1. As players, we want to play something fun so that we're not bored.
+## 1. As players, we want to play something fun so that we're not bored.
 
 ## 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
 - Elaboration: Users should have the ability to control the character so that they can escape reality with a 2D character making there own choices.
@@ -10,9 +10,9 @@
 
 ## 4. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 
-### 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
+## 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
 
-### 6. Story: As a cashier I want to experience the worst Black Friday so that I can be grateful today.
+## 6. Story: As a cashier I want to experience the worst Black Friday so that I can be grateful today.
 - Elaboration: I have only been told horrors of those days, I need to experience this.
 - Constraints: none
 - Effort Estimation: 34
