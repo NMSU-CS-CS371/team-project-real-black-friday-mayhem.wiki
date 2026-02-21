@@ -20,7 +20,7 @@
 ### 4. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
 - Elaboration: I want a character to go on an arc over the course of the game.
 - Constraints: Story Complexity
-- Effort Estimation: 13
+- Effort Estimation: 34
 - Acceptance Test: Give an NPC a story arc controlled by the user.
 ### 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
 
