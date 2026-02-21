@@ -26,4 +26,4 @@ Our vision for this game is to create an engaging, interactive experience with m
 - Funny NPC interactions
 
 ## Product Core
-- Describe the single thing that your product will do better than any others. This will help your project effort to focus on what really matters.
+- Fun gameplay, bizarre personality, and varying art styles all dependent on player's input.
