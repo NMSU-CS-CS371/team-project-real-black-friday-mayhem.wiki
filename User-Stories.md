@@ -23,6 +23,10 @@
 - Effort Estimation: 34
 - Acceptance Test: Give an NPC a story arc controlled by the user.
 ### 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
+- Elaboration: Navigate chaotic environments with a sense of urgency, managing a limited budget to splurge on 2008 "nostalgia."
+- Constraints: historical accuracy
+- Effort Estimation: 34
+- Acceptance Test: Player starts with a fixed 2008-appropriate budget, can purchase historically accurate 2008 items, and cannot exceed their available funds when completing checkout.
 
 ### 6. Story: As a cashier I want to experience the worst Black Friday so that I can be grateful today.
 - Elaboration: I have only been told horrors of those days, I need to experience this.
