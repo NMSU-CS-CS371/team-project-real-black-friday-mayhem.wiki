@@ -12,5 +12,6 @@ User stories go here.
 4. As a kid, I want a simple design so that I can understand how to play easily.
 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
 6. As a cashier I want to experience the worst Black Friday so that I can be grateful today.
+- I have only been told horrors of those days, I need to experience this.
 
 
