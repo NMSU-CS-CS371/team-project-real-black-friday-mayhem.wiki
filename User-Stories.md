@@ -1,6 +1,6 @@
-## 1. As players, we want to play something fun so that we're not bored.
+# 1. As players, we want to play something fun so that we're not bored.
 
-### 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
+## 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
 - Elaboration: Users should have the ability to control the character so that they can escape reality with a 2D character making there own choices.
 - Constraints: none
 - Effort Estimation: 13
