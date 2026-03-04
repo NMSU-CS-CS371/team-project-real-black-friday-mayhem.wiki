@@ -10,7 +10,7 @@
 - Logan Flowers
 
 ### Sprint technical lead:
-- Sam
+- Samiel Thai
 
 ### Sprint velocity:
 - After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
