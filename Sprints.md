@@ -1,4 +1,4 @@
-## Sprint 1
+# Sprint 1
 
 ### Sprint dates: 
 - begin: 2/25/26  end: 3/4/26
