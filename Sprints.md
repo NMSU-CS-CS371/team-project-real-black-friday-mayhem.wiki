@@ -5,6 +5,12 @@
 
 ### Sprint goals:
 - the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
+- get basic player movement
+- basic map
+- some basic objects
+- basic mini game
+- all parts are put in the main and don't have any merging conflicts
+- DEMO: the map, player, and mini games
 
 ### Sprint scrum master:
 - Logan Flowers
