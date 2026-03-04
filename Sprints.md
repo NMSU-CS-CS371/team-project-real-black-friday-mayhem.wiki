@@ -18,7 +18,7 @@
 - Samiel Thai
 
 ### Sprint velocity:
-- After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
+- 13 points
 
 ### Team performance:
 - Describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
