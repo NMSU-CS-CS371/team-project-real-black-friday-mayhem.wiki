@@ -21,7 +21,11 @@
 - 13 points
 
 ### Team performance:
-- Describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
+- Jaiden Covarrubias 25%
+- Jaiden Hernandez 19%
+- Jolena Stolp 19%
+- Logan Flowers 19%
+- Samiel Thai 18%
 
 ### Sprint reflection:
 - Describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
