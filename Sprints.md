@@ -25,3 +25,6 @@
 
 ### Sprint reflection:
 - describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
+
+# Sprint 2
+
