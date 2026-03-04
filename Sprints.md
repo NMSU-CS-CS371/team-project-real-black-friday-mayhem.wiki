@@ -4,7 +4,6 @@
 - begin: 2/25/26  end: 3/4/26
 
 ### Sprint goals:
-- the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
 - get basic player movement
 - basic map
 - some basic objects
