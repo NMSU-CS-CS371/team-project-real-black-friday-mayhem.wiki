@@ -37,7 +37,7 @@
 # Sprint 2 (Current)
 
 ### Sprint dates: 
-- begin: 3/4/26  end: ???
+- begin: 3/4/26  end: 3/25/26
 
 ### Sprint goals:
 - collisions
