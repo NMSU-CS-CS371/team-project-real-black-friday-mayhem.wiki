@@ -28,5 +28,9 @@
 - Samiel Thai 18%
 
 ### Sprint reflection:
-- Describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
+#### What went well
+- meeting up every Friday to talk about what we are working on
+- game direction
+#### What didn't go well
+- Organization (we need to work on how we organize everything)
 
