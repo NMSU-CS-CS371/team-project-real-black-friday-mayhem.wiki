@@ -21,10 +21,8 @@
 - After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
 
 ### Team performance:
-- describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
+- Describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
 
 ### Sprint reflection:
-- describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
-
-# Sprint 2
+- Describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
