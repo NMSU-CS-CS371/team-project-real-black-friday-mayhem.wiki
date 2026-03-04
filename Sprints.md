@@ -34,3 +34,35 @@
 #### What didn't go well
 - Organization (we need to work on how we organize everything)
 
+# Sprint 2 (Current)
+
+### Sprint dates: 
+- begin: 3/4/26  end: ???
+
+### Sprint goals:
+- collisions
+- switching between scenes
+- inventory
+- wallet
+- bare bones enemy
+- map design
+- DEMO: ???
+
+### Sprint scrum master:
+- Logan Flowers
+
+### Sprint technical lead:
+- Samiel Thai
+
+### Sprint velocity:
+
+### Team performance:
+- Jaiden Covarrubias 
+- Jaiden Hernandez 
+- Jolena Stolp 
+- Logan Flowers 
+- Samiel Thai 
+
+### Sprint reflection:
+#### What went well
+#### What didn't go well
