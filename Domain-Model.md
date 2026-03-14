@@ -18,7 +18,7 @@
 - Inventory contains items
 - Item tracks Discount
 ### Key Rules/Constraints: 
--The game has a map that includes the player and entities that interact with each other. 
--Enemies can trigger minigames that give items to the player, or the map may also give items to the player.
+- The game has a map that includes the player and entities that interact with each other. 
+- Enemies can trigger minigames that give items to the player, or the map may also give items to the player.
 ### Scope Limitations: 
 - This model does not include the game manager
