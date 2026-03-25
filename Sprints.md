@@ -34,7 +34,7 @@
 #### What didn't go well
 - Organization (we need to work on how we organize everything)
 
-# Sprint 2 (Current)
+# Sprint 2
 
 ### Sprint dates: 
 - begin: 3/4/26  end: 3/25/26
@@ -55,13 +55,49 @@
 - Samiel Thai
 
 ### Sprint velocity:
+- ?? points
 
 ### Team performance:
-- Jaiden Covarrubias 
-- Jaiden Hernandez 
-- Jolena Stolp 
-- Logan Flowers 
-- Samiel Thai 
+- Jaiden Covarrubias 19%
+- Jaiden Hernandez 20%
+- Jolena Stolp 24%
+- Logan Flowers 19%
+- Samiel Thai 18%
+
+### Sprint reflection:
+#### What went well
+- teamwork
+- got better at git
+- most things got implemented
+- new features
+- fixed bugs
+
+#### What didn't go well
+- merging
+
+# Sprint 3 (Current)
+
+### Sprint dates: 
+- begin: 3/25/26  end: 4/8/26
+
+### Sprint goals:
+- TODO
+- DEMO: ???
+
+### Sprint scrum master:
+- Logan Flowers
+
+### Sprint technical lead:
+- Samiel Thai
+
+### Sprint velocity:
+
+### Team performance:
+- Jaiden Covarrubias 20%
+- Jaiden Hernandez 20%
+- Jolena Stolp 20%
+- Logan Flowers 20%
+- Samiel Thai 20%
 
 ### Sprint reflection:
 #### What went well
