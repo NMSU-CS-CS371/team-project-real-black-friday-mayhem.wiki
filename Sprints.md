@@ -46,7 +46,7 @@
 - wallet
 - bare bones enemy
 - map design
-- DEMO: ???
+- DEMO: working game with enemy and shopping minigames with better physics and better map
 
 ### Sprint scrum master:
 - Logan Flowers
@@ -54,8 +54,8 @@
 ### Sprint technical lead:
 - Samiel Thai
 
-### Sprint velocity:
-- ?? points
+### Sprint velocity: 
+- closed 10 issues
 
 ### Team performance:
 - Jaiden Covarrubias 19%
@@ -81,7 +81,13 @@
 - begin: 3/25/26  end: 4/8/26
 
 ### Sprint goals:
-- TODO
+- Player sprite
+- Shop graphics
+- Scalper enemy and mini game done
+- New enemy
+- Wallet
+- Some functioning UI
+- Shops added to the map
 - DEMO: ???
 
 ### Sprint scrum master:
