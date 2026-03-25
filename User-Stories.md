@@ -1,10 +1,8 @@
-### 1. As players, we want to play something fun so that we're not bored.
-- Elaboration: The player should not get too bored during gameplay, but also not too frustrated by difficulty or unforgiving errors in code. 
-- Constraints: Create something easy to learn but hard to master
-- Effort Estimation: 144
-- Acceptance Test: The game keeps a user going back to replay, preferably says something along the lines of "I forgot how long I was playing" and would play outside of play testing. 
-
-
+### 1: As a genAlpha with no attention span, I want minigames so that I can get more from my game, and not get bored with the same thing
+- Elaboration: The player should not get too bored during gameplay, and so minigames help to make new experiences and more to interact with. 
+- Constraints: there mini 
+- Effort Estimation: 89
+- Acceptance Test: The mini games need to make sense in the world but still be different and fun
 
 ### 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
 - Elaboration: Users should have the ability to control the character so that they can escape reality with a 2D character making there own choices.
@@ -33,5 +31,6 @@
 - Constraints: none
 - Effort Estimation: 34
 - Acceptance Test: Make game as accurate to the 2008 Black Friday as possible for full immersion.
+
 
 
