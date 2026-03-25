@@ -10,27 +10,26 @@
 - Effort Estimation: 13
 - Acceptance Test: The user can control the character
 
-### 3. As a kid, I want a simple design so that I can understand how to play easily.
- - Elaboration: Kids have less gaming experience and fewer fine motor skills. They generally prefer playing something they feel they can pick up and play.
- - Constraints: Keep the game interesting for all ages without being too complex.
- - Effort Estimation: 21
- - Acceptance Test: Is the game easy to pick up and play?
-### 4. As a roleplayer, I want to have a good story so that I can immerse myself in the game.
+### 3. As a gamer, I want colorful objects and animated visuals so that the game feels exciting and engaging.
+- Elaboration: Gamers are drawn to visually stimulating experiences. Colorful palettes and smooth animations make the game feel polished and alive. Visual feedback includes animations on scoring, and transitions between screens.
+- Constraints: Animations must not interfere with gameplay readability or cause visual clutter. Performance must not be significantly impacted; animations should be lightweight and not cause lag or frame drops. Color choices must maintain sufficient contrast to remain accessible. Must be consistent with the overall art style/theme of the game.
+- Effort Estimate: 21
+- Acceptance Tests: Animations run at a smooth, consistent rate without noticeable lag on target devices. 
+
+### 4. As a Barnes and Nobles customer, I want to have a interactive storytelling so that I can immerse myself in the game.
 - Elaboration: I want a character to go on an arc over the course of the game.
 - Constraints: Story Complexity
 - Effort Estimation: 34
 - Acceptance Test: Give an NPC a story arc controlled by the user.
+
 ### 5. As a college student, I want to live through 2008's black friday so that I can feel the rush of actually having money to spend.
 - Elaboration: Navigate chaotic environments with a sense of urgency, managing a limited budget to splurge on 2008 "nostalgia."
 - Constraints: historical accuracy
 - Effort Estimation: 34
 - Acceptance Test: Player starts with a fixed 2008-appropriate budget, can purchase historically accurate 2008 items, and cannot exceed their available funds when completing checkout.
 
-### 6. Story: As a cashier I want to experience the worst Black Friday so that I can be grateful today.
-- Elaboration: I have only been told horrors of those days, I need to experience this.
+### 6. As a cashier, I want to run over customers on Black Friday so that I can live out my dreams.
+- Elaboration: I hate my job.
 - Constraints: none
 - Effort Estimation: 34
-- Acceptance Test: Make game as accurate to the 2008 Black Friday as possible for full immersion.
-
-
-
+- Acceptance Test: NPC's are runoverable
