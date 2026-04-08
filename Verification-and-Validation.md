@@ -1,18 +1,18 @@
 # Verification
-Player
+##Player
 - Player movement (forward, back, left, right, turn, stop)
 
-Obstacles
+##Obstacles
 - Collision physics
 
-Map
+##Map
 - Boundaries
 
-Enemies
+##Enemies
 - Collision
 - Movements, hit box
 
-Shop Games
+##Shop Games
 - Hit box
 
 # Validation
