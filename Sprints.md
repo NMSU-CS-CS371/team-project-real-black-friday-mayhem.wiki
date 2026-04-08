@@ -55,7 +55,7 @@
 - Samiel Thai
 
 ### Sprint velocity: 
-- closed 10 issues
+- 52 points
 
 ### Team performance:
 - Jaiden Covarrubias 19%
@@ -75,7 +75,7 @@
 #### What didn't go well
 - merging
 
-# Sprint 3 (Current)
+# Sprint 3
 
 ### Sprint dates: 
 - begin: 3/25/26  end: 4/8/26
@@ -88,7 +88,46 @@
 - Wallet
 - Some functioning UI
 - Shops added to the map
-- DEMO: ???
+- DEMO: showed new menu, wallet, new map, and improved Scalper + minigame
+
+### Sprint scrum master:
+- Logan Flowers
+
+### Sprint technical lead:
+- Samiel Thai
+
+### Sprint velocity: 
+- 50 points
+
+### Team performance:
+- Jaiden Covarrubias 20%
+- Jaiden Hernandez 21%
+- Jolena Stolp 18%
+- Logan Flowers 21%
+- Samiel Thai 20%
+
+### Sprint reflection:
+#### What went well
+- Better at creating objects fast in Godot
+- Branch merging!!!
+#### What didn't go well
+- Finding or creating sprites/textures
+- Finding 3d models/props
+
+# Sprint 4 (Current)
+
+### Sprint dates: 
+- begin: 4/8/26  end: 4/21/26
+
+### Sprint goals:
+- Granny and Karen on the map
+- Granny and Karen minigames
+- NPCs run overable
+- Options menu 
+- More objects
+- All functionality needs to be done
+- Shop Graphics and implementation
+- DEMO: 
 
 ### Sprint scrum master:
 - Logan Flowers
