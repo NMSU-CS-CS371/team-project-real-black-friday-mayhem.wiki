@@ -55,7 +55,7 @@
 - Samiel Thai
 
 ### Sprint velocity: 
-- 52 points
+- 54 points
 
 ### Team performance:
 - Jaiden Covarrubias 19%
@@ -97,7 +97,7 @@
 - Samiel Thai
 
 ### Sprint velocity: 
-- 50 points
+- 48 points
 
 ### Team performance:
 - Jaiden Covarrubias 20%
