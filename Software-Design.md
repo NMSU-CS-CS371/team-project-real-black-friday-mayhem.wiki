@@ -11,10 +11,16 @@
 - Enemies
 - Shopping Minigame 1
 - Shopping Minigame 2
+- Checkpoint
 
 ### Core Relationships (Verbs):
-- 
+- The world spawns everything and connects everything
+- Inventory is associated with the Player
+- Enemies give a signal to the player
+- Entities inherit checkpoints
+
 ### Key Rules/Constraints: 
-- 
+- Time
+
 ### Scope Limitations: 
-- 
+- Pixel Shader
