@@ -1,12 +1,12 @@
-### 1: As a genAlpha with no attention span, I want minigames so that I can get more from my game, and not get bored with the same thing
-- Elaboration: The player should not get too bored during gameplay, and so minigames help to make new experiences and more to interact with. 
+### 1: As a genAlpha with no attention span, I want minigames so that have a variety of actions as to not get bored.
+- Elaboration: The player should not get too bored during gameplay, and so minigames should have many options for the player to choose from. 
 - Constraints: there mini 
 - Effort Estimation: 89
 - Acceptance Test: The mini games need to make sense in the world but still be different and fun
 
-### 2. Story: As a gamer, I want to control the character so that I can have an interactive experience
-- Elaboration: Users should have the ability to control the character so that they can escape reality with a 2D character making there own choices.
-- Constraints: none
+### 2. Story: As a gamer, I want to have full control over the character to explore the map and all the other minigames.
+- Elaboration: Users should have the ability to control the character and their inventory for full player choice.
+- Constraints: Keyboard controls and boundaries
 - Effort Estimation: 13
 - Acceptance Test: The user can control the character
 
@@ -17,7 +17,7 @@
 - Acceptance Tests: Animations run at a smooth, consistent rate without noticeable lag on target devices. 
 
 ### 4. As a Barnes and Nobles customer, I want to have a interactive storytelling so that I can immerse myself in the game.
-- Elaboration: I want a character to go on an arc over the course of the game.
+- Elaboration: Player should have at least one storytelling like action in the game. Dialogue options or moral choice that influences events.
 - Constraints: Story Complexity
 - Effort Estimation: 34
 - Acceptance Test: Give an NPC a story arc controlled by the user.
