@@ -114,7 +114,7 @@
 - Finding or creating sprites/textures
 - Finding 3d models/props
 
-# Sprint 4 (Current)
+# Sprint 4
 
 ### Sprint dates: 
 - begin: 4/8/26  end: 4/21/26
@@ -127,7 +127,53 @@
 - More objects
 - All functionality needs to be done
 - Shop Graphics and implementation
-- DEMO: 
+- DEMO: new map look, all enemies, Karen mini game, new objects, can fullscreen game.
+
+### Sprint scrum master:
+- Logan Flowers
+
+### Sprint technical lead:
+- Samiel Thai
+
+### Sprint velocity: 
+- 51 points
+
+### Team performance:
+- Jaiden Covarrubias 18%
+- Jaiden Hernandez 19%
+- Jolena Stolp 21%
+- Logan Flowers 20%
+- Samiel Thai 22%
+
+### Sprint reflection:
+#### What went well
+- Music
+- Shopping minigames
+- Objects
+- Karen mini game
+
+#### What didn't go well
+- Didn't finish implementation of Grandma mini game
+- NPC's can't be run over
+- Didn't finish all functionality
+- Left everything to the last minute because of exams
+
+# Sprint 5 FINAL (Current)
+
+### Sprint dates: 
+- begin: 4/22/26  end: 5/6/26
+
+### Sprint goals:
+- Voice Lines
+- Sound Effects
+- Grandma done
+- NPC's runoverable
+- Close shops after you visit
+- fix backgrounds for enemies' mini game
+- add a tutorial of some kind for Karen
+- Finishing/fixing anything that needs fixing
+- Finish the game
+- DEMO: A Finished Game
 
 ### Sprint scrum master:
 - Logan Flowers
@@ -147,3 +193,4 @@
 ### Sprint reflection:
 #### What went well
 #### What didn't go well
+
