@@ -158,7 +158,7 @@
 - Didn't finish all functionality
 - Left everything to the last minute because of exams
 
-# Sprint 5 FINAL (Current)
+# Sprint 5 FINAL
 
 ### Sprint dates: 
 - begin: 4/22/26  end: 5/6/26
@@ -182,6 +182,7 @@
 - Samiel Thai
 
 ### Sprint velocity:
+- 60 points
 
 ### Team performance:
 - Jaiden Covarrubias 20%
@@ -192,5 +193,10 @@
 
 ### Sprint reflection:
 #### What went well
+- We all did a lot (we locked in)
+- Grandma minigame
+- We finished
+- good communication
 #### What didn't go well
+- a few merging issues
 
